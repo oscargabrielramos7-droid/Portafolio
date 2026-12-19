@@ -3,60 +3,362 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi Portafolio</title>
+  <meta name="description" content="Portafolio personal de Oscar Gabriel Ramos, Técnico Superior en Sistemas Informáticos en Cochabamba, Bolivia. Trabajador social y especialista en atención al cliente.">
+  <meta name="author" content="Oscar Gabriel Ramos">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Oscar Gabriel Ramos | Portafolio">
+  <meta property="og:description" content="Técnico Superior en Sistemas Informáticos. Trabajador social y especialista en atención al cliente.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/profile.svg">
+  <meta property="og:locale" content="es_BO">
+
+  <title>Oscar Gabriel Ramos | Portafolio</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav">
-      <a class="logo" href="#">Mi Portafolio</a>
-      <ul class="nav-links">
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
+  <!-- Enlace para saltar al contenido (accesibilidad) -->
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="nav__logo" href="#inicio" aria-label="Ir al inicio">
+        <span class="nav__logo-mark">OGR</span>
+        <span class="nav__logo-text">Oscar Ramos</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+        <span class="nav__toggle-line"></span>
+      </button>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="nav__link" href="#habilidades">Habilidades</a></li>
+          <li><a class="nav__link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav__link" href="#experiencia">Experiencia</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar a modo oscuro" title="Cambiar tema">
+          <!-- Icono sol (visible en modo oscuro) -->
+          <svg class="icon icon--sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Icono luna (visible en modo claro) -->
+          <svg class="icon icon--moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
     </nav>
   </header>
 
   <main>
+    <!-- ==================== HERO ==================== -->
     <section class="hero" id="inicio">
-      <h1>Hola, soy <span class="accent">Tu Nombre</span></h1>
-      <p>Desarrollador web apasionado por crear experiencias digitales.</p>
-      <a class="btn" href="#proyectos">Ver proyectos</a>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__eyebrow">Hola, soy</p>
+          <h1 class="hero__title">Oscar Gabriel <span class="text-accent">Ramos</span></h1>
+          <p class="hero__role">Tec. Sup. Sistemas Informáticos</p>
+          <p class="hero__tagline">Trabajador Social y Especialista en Atención al Cliente</p>
+          <p class="hero__location">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            Cochabamba, Bolivia
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn--outline" href="#contacto">Contactar</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__photo-wrapper">
+            <img class="hero__photo" src="assets/img/profile.svg" alt="Foto de Oscar Gabriel Ramos" width="360" height="360" loading="eager">
+          </div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#sobre-mi" aria-label="Ir a la sección Sobre mí">
+        <span>Desliza</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <polyline points="19 12 12 19 5 12"></polyline>
+        </svg>
+      </a>
     </section>
 
-    <section class="section" id="sobre-mi">
-      <h2>Sobre mí</h2>
-      <p>Soy un desarrollador en formación con interés en construir sitios web limpios, funcionales y accesibles.</p>
-    </section>
+    <!-- ==================== SOBRE MÍ ==================== -->
+    <section class="section" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+      <div class="container">
+        <p class="section__eyebrow reveal">Conóceme</p>
+        <h2 class="section__title reveal" id="titulo-sobre-mi">Sobre mí</h2>
+        <div class="about reveal">
+          <div class="about__text">
+            <p>
+              Soy <strong>Técnico Superior en Sistemas Informáticos</strong> con vocación de servicio y un fuerte enfoque en las personas. 
+              Combino mis conocimientos en tecnología con mi experiencia como <strong>trabajador social</strong> y 
+              <strong>especialista en atención al cliente</strong> para brindar soluciones claras, humanas y efectivas.
+            </p>
+            <p>
+              Me caracterizo por la responsabilidad, la empatía y el compromiso con cada tarea. Disfruto aprender, 
+              resolver problemas y ayudar a que la tecnología sea una herramienta accesible para todos.
+            </p>
+            <div class="about__details">
+              <div class="about__detail">
+                <span class="about__detail-label">Nombre</span>
+                <span class="about__detail-value">Oscar Gabriel Ramos</span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label">Ubicación</span>
+                <span class="about__detail-value">Cochabamba, Bolivia</span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label">Correo</span>
+                <span class="about__detail-value">
+                  <a href="mailto:oscargabrielramos7@gmail.com">oscargabrielramos7@gmail.com</a>
+                </span>
+              </div>
+              <div class="about__detail">
+                <span class="about__detail-label">Disponibilidad</span>
+                <span class="about__detail-value">Abierto a oportunidades</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__highlights">
+            <div class="highlight-card">
+              <span class="highlight-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </span>
+              <h3 class="highlight-card__title">Sistemas Informáticos</h3>
+              <p class="highlight-card__text">Soporte, mantenimiento y soluciones tecnológicas prácticas.</p>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </span>
+              <h3 class="highlight-card__title">Atención al Cliente</h3>
+              <p class="highlight-card__text">Comunicación clara, empática y orientada a resolver.</p>
+            </div>
+            <div class="highlight-card">
+              <span class="highlight-card__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </span>
+              <h3 class="highlight-card__title">Trabajo Social</h3>
+              <p class="highlight-card__text">Compromiso con las personas y el impacto positivo en la comunidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>    <!-- ==================== HABILIDADES ==================== -->
+    <section class="section section--alt" id="habilidades" aria-labelledby="titulo-habilidades">
+      <div class="container">
+        <p class="section__eyebrow reveal">Lo que hago</p>
+        <h2 class="section__title reveal" id="titulo-habilidades">Habilidades</h2>
+        <p class="section__lead reveal">Tecnologías y competencias que aplico en mi trabajo diario.</p>
 
-    <section class="section" id="proyectos">
-      <h2>Proyectos</h2>
-      <div class="projects">
-        <article class="card">
-          <h3>Proyecto 1</h3>
-          <p>Descripción breve del proyecto.</p>
-        </article>
-        <article class="card">
-          <h3>Proyecto 2</h3>
-          <p>Descripción breve del proyecto.</p>
-        </article>
-        <article class="card">
-          <h3>Proyecto 3</h3>
-          <p>Descripción breve del proyecto.</p>
-        </article>
+        <div class="skills-grid reveal">
+          <div class="skills-group">
+            <h3 class="skills-group__title">Tecnología</h3>
+            <div class="chips">
+              <span class="chip">Soporte técnico</span>
+              <span class="chip">Mantenimiento de PC</span>
+              <span class="chip">Redes</span>
+              <span class="chip">Windows</span>
+              <span class="chip">Linux</span>
+              <span class="chip">Microsoft Office</span>
+              <span class="chip">Hardware</span>
+              <span class="chip">Instalación de software</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h3 class="skills-group__title">Desarrollo web</h3>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Git &amp; GitHub</span>
+              <span class="chip">Diseño responsive</span>
+            </div>
+          </div>
+          <div class="skills-group">
+            <h3 class="skills-group__title">Habilidades personales</h3>
+            <div class="chips">
+              <span class="chip">Atención al cliente</span>
+              <span class="chip">Trabajo social</span>
+              <span class="chip">Comunicación</span>
+              <span class="chip">Trabajo en equipo</span>
+              <span class="chip">Resolución de problemas</span>
+              <span class="chip">Empatía</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="contacto">
-      <h2>Contacto</h2>
-      <p>Puedes escribirme a <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a>.</p>
+    <!-- ==================== PROYECTOS ==================== -->
+    <section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
+      <div class="container">
+        <p class="section__eyebrow reveal">Mi trabajo</p>
+        <h2 class="section__title reveal" id="titulo-proyectos">Proyectos</h2>
+        <p class="section__lead reveal">Algunos proyectos y trabajos que representan lo que hago. (Puedes editar esta lista en <code>js/main.js</code>).</p>
+
+        <!-- Las tarjetas se generan dinámicamente desde el array "proyectos" en js/main.js -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Renderizado por JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCIA / EDUCACIÓN ==================== -->
+    <section class="section section--alt" id="experiencia" aria-labelledby="titulo-experiencia">
+      <div class="container">
+        <p class="section__eyebrow reveal">Mi recorrido</p>
+        <h2 class="section__title reveal" id="titulo-experiencia">Experiencia y educación</h2>
+
+        <div class="timeline reveal">
+          <article class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <p class="timeline__date">Formación académica</p>
+              <h3 class="timeline__title">Técnico Superior en Sistemas Informáticos</h3>
+              <p class="timeline__place">Instituto / Centro de formación</p>
+              <p class="timeline__desc">Formación en soporte técnico, redes, mantenimiento de equipos y fundamentos de desarrollo de software.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <p class="timeline__date">Experiencia</p>
+              <h3 class="timeline__title">Especialista en Atención al Cliente</h3>
+              <p class="timeline__place">Organización / Empresa</p>
+              <p class="timeline__desc">Atención directa a usuarios, resolución de consultas y orientación con un trato empático y profesional.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <p class="timeline__date">Experiencia</p>
+              <h3 class="timeline__title">Trabajador Social</h3>
+              <p class="timeline__place">Comunidad / Institución</p>
+              <p class="timeline__desc">Acompañamiento y apoyo a personas, trabajo comunitario y enfoque en el bienestar social.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACTO ==================== -->
+    <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <p class="section__eyebrow reveal">Hablemos</p>
+        <h2 class="section__title reveal" id="titulo-contacto">Contacto</h2>
+        <p class="section__lead reveal">¿Tienes una propuesta o quieres saludar? Escríbeme y te responderé lo antes posible.</p>
+
+        <div class="contact reveal">
+          <div class="contact__info">
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </span>
+              <div>
+                <p class="contact__label">Correo</p>
+                <a class="contact__value" href="mailto:oscargabrielramos7@gmail.com">oscargabrielramos7@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </span>
+              <div>
+                <p class="contact__label">Ubicación</p>
+                <p class="contact__value">Cochabamba, Bolivia</p>
+              </div>
+            </div>
+
+            <div class="contact__socials">
+              <p class="contact__label">Redes</p>
+              <div class="social-links">
+                <a class="social-link" href="https://github.com/oscargabrielramos7-droid" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a class="social-link" href="mailto:oscargabrielramos7@gmail.com" aria-label="Enviar correo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="nombre">Nombre</label>
+              <input class="form-input" type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="correo">Correo</label>
+              <input class="form-input" type="email" id="correo" name="correo" placeholder="tu-correo@ejemplo.com" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="mensaje">Mensaje</label>
+              <textarea class="form-input form-input--textarea" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+            </div>
+            <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+            <button class="btn btn--primary btn--full" type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
+  <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
-    <p>&copy; 2026 Mi Portafolio. Todos los derechos reservados.</p>
+    <div class="container footer__inner">
+      <p class="footer__brand">
+        <span class="nav__logo-mark">OGR</span>
+        <span>Oscar Gabriel Ramos</span>
+      </p>
+      <div class="footer__socials">
+        <a class="social-link" href="https://github.com/oscargabrielramos7-droid" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a class="social-link" href="mailto:oscargabrielramos7@gmail.com" aria-label="Enviar correo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
+      <p class="footer__copy">&copy; <span id="current-year"></span> Oscar Gabriel Ramos. Hecho con dedicación.</p>
+    </div>
   </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Volver arriba" title="Volver arriba">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
 
   <script src="js/main.js"></script>
 </body>

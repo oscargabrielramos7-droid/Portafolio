@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Proyecto 3">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2563eb;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#g3)"/>
+  <rect x="180" y="130" width="840" height="400" rx="16" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)" stroke-width="2"/>
+  <text x="600" y="195" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="rgba(255,255,255,0.95)" text-anchor="middle" font-weight="700">Checklist de Mantenimiento</text>
+  <g fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="3">
+    <rect x="280" y="250" width="36" height="36" rx="8"/>
+    <rect x="280" y="320" width="36" height="36" rx="8"/>
+    <rect x="280" y="390" width="36" height="36" rx="8"/>
+  </g>
+  <polyline points="288,268 298,278 314,256" fill="none" stroke="#86efac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="288,338 298,348 314,326" fill="none" stroke="#86efac" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="340" y="258" width="520" height="16" rx="6" fill="rgba(255,255,255,0.25)"/>
+  <rect x="340" y="328" width="460" height="16" rx="6" fill="rgba(255,255,255,0.25)"/>
+  <rect x="340" y="398" width="400" height="16" rx="6" fill="rgba(255,255,255,0.25)"/>
+  <text x="600" y="630" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="rgba(255,255,255,0.9)" text-anchor="middle">Proyecto de ejemplo</text>
+</svg>
